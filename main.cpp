@@ -1,10 +1,18 @@
 #include "_config/_config.h"
 #include "uCosmos/uCosmos.h"
 
-#include <iostream>
-#include <string.h>
-#include "test.h"
+#if COMPONENT_CIPHER_AES128
+	#include "cipher_aes128/aes128_cbc_soft.h"
+	#include "cipher_aes128/aes128_ecb_soft.h"
+#endif
 
+#if COMPONENT_CIPHER_SBOX
+	#include "cipher_sbox/sbox.h"
+#endif
+
+#if COMPONENT_CRC
+	#include "crc/crc.h"
+#endif
 
 #define GENERATE_SLEEP_TASK(name)    \
 	void name(run_mode_t run_mode) { \
@@ -86,7 +94,7 @@ void sensor_task(run_mode_t run_mode) {
 int main() {
     uCosmos_init();
 
-    task_add(hello_task, 1000);
+    // task_add(hello_task, 1000);
     task_add(clock_task, 10000);
 	task_add(display_task, 20);
 	task_add(sensor_task, 100);
