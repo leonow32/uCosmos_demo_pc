@@ -1,0 +1,12 @@
+[submodule "uCosmos"]
+	path = uCosmos
+	url = https://github.com/leonow32/uCosmos.git
+[submodule "cipher_aes128"]
+	path = cipher_aes128
+	url = https://github.com/leonow32/cipher_aes128.git
+[submodule "cipher_sbox"]
+	path = cipher_sbox
+	url = https://github.com/leonow32/cipher_sbox.git
+[submodule "crc"]
+	path = crc
+	url = https://github.com/leonow32/crc.git
