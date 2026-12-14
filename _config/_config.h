@@ -1,6 +1,3 @@
-// THIS IS A TEMPLATE FILE
-// Read the readme.md file. This file should be modified to suit your needs.
-
 #ifndef GENERAL_CONFIG_H_
 #define GENERAL_CONFIG_H_
 
