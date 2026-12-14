@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
-project(DemoProject VERSION 0.0.1 LANGUAGES C CXX)
+project(uCosmos_demo VERSION 0.0.1 LANGUAGES C CXX)
 
-add_executable(DemoProject
+add_executable(uCosmos_demo
     "main.cpp"
 
     "cipher_aes128/aes128_cbc_soft.cpp"
@@ -21,6 +21,6 @@ add_executable(DemoProject
     "uCosmos/uCosmos.cpp"
 )
 
-target_include_directories(DemoProject PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
-target_compile_definitions(DemoProject PRIVATE _POSIX_C_SOURCE=200809L)
-set_property(TARGET DemoProject PROPERTY CXX_STANDARD 17)
+target_include_directories(uCosmos_demo PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
+target_compile_definitions(uCosmos_demo PRIVATE _POSIX_C_SOURCE=200809L)
+set_property(TARGET uCosmos_demo PROPERTY CXX_STANDARD 17)
