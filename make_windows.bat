@@ -10,7 +10,7 @@ if errorlevel 1 goto :error
 cmake --build build_windows --config Release --parallel
 if errorlevel 1 goto :error
 
-echo Please type build_windows\uCosmos_demo.exe to run the application.
+call build_windows\uCosmos_demo.exe
 exit /b 0
 
 :error
