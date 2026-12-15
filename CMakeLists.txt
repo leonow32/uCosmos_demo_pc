@@ -14,6 +14,10 @@ add_executable(uCosmos_demo
     "crc/crc.cpp"
     "crc/crc_demo.cpp"
 
+    "tools_esp32/tools_esp32.cpp"
+
+    "tools_rp/tools_rp.cpp"
+
     "uCosmos/commands.cpp"
     "uCosmos/console.cpp"
     "uCosmos/hal.cpp"
@@ -21,20 +25,8 @@ add_executable(uCosmos_demo
     "uCosmos/uCosmos.cpp"
 )
 
-if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO")
-    message("PRODUCT_DEMO is enabled")
-    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO=1)
-endif()
-
-if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO_A")
-    message("PRODUCT_DEMO_A is enabled")
-    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_A=1)
-endif()
-
-if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO_B")
-    message("PRODUCT_DEMO_B is enabled")
-    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_B=1)
-endif()
+message(STATUS "Building ${SELECTED_PRODUCT}")
+target_compile_definitions(uCosmos_demo PRIVATE "${SELECTED_PRODUCT}=1")
 
 target_include_directories(uCosmos_demo PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_definitions(uCosmos_demo PRIVATE _POSIX_C_SOURCE=200809L)

@@ -14,6 +14,14 @@
 	#include "crc/crc.h"
 #endif
 
+#if COMPONENT_TOOLS_ESP32
+	#include "tools_esp32/esp32.h"
+#endif
+
+#if COMPONENT_TOOLS_RP
+	#include "tools_rp/rp.h"
+#endif
+
 #define GENERATE_SLEEP_TASK(name)    \
 	void name(run_mode_t run_mode) { \
 		if(run_mode == os_run)       \

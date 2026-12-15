@@ -3,8 +3,8 @@
 
 // Product selection is make by CMakePresets.json file, not here
 // #define PRODUCT_DEMO						1
-// #define PRODUCT_DEMO_A						0
-// #define PRODUCT_DEMO_B						0
+// #define PRODUCT_DEMO_A					0
+// #define PRODUCT_DEMO_B					0
 
 // Components for each product
 #if PRODUCT_DEMO
