@@ -1,8 +1,8 @@
 {
-    "version": 8,
+    "version": 3,
     "configurePresets": [
         {
-            "name": "uCosmosPreset_Demo",
+            "name": "PRODUCT_DEMO",
             "generator": "MinGW Makefiles",
             "binaryDir": "${sourceDir}/build_windows",
             "cacheVariables": {
@@ -10,25 +10,25 @@
                 "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
                 "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
                 "CMAKE_BUILD_TYPE": "Debug",
-                "SELECTED_PRODUCT": "DEMO"
+                "SELECTED_PRODUCT": "PRODUCT_DEMO"
             }
         },
         {
-            "name": "uCosmosPreset_DemoA",
+            "name": "PRODUCT_DEMO_A",
             "inherits": [
-                "uCosmosPreset_Demo"
+                "PRODUCT_DEMO"
             ],
             "cacheVariables": {
-                "SELECTED_PRODUCT": "DEMO_A"
+                "SELECTED_PRODUCT": "PRODUCT_DEMO_A"
             }
         },
         {
-        "name": "uCosmosPreset_DemoB",
+        "name": "PRODUCT_DEMO_B",
         "inherits": [
-            "uCosmosPreset_Demo"
+            "PRODUCT_DEMO"
         ],
         "cacheVariables": {
-            "SELECTED_PRODUCT": "DEMO_B"
+            "SELECTED_PRODUCT": "PRODUCT_DEMO_B"
         }
     }
     ]

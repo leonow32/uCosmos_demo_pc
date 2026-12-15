@@ -21,18 +21,18 @@ add_executable(uCosmos_demo
     "uCosmos/uCosmos.cpp"
 )
 
-if(SELECTED_PRODUCT STREQUAL "DEMO")
-    message("DEMO is enabled")
+if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO")
+    message("PRODUCT_DEMO is enabled")
     target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO=1)
 endif()
 
-if(SELECTED_PRODUCT STREQUAL "DEMO_A")
-    message("DEMO_A is enabled")
+if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO_A")
+    message("PRODUCT_DEMO_A is enabled")
     target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_A=1)
 endif()
 
-if(SELECTED_PRODUCT STREQUAL "DEMO_B")
-    message("DEMO_B is enabled")
+if(SELECTED_PRODUCT STREQUAL "PRODUCT_DEMO_B")
+    message("PRODUCT_DEMO_B is enabled")
     target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_B=1)
 endif()
 

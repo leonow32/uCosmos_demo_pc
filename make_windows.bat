@@ -1,7 +1,10 @@
 @echo off
 setlocal
 
-cmake --preset "uCosmosPreset_Demo" -DCMAKE_BUILD_TYPE=Release
+set "PRESET=%1"
+if not defined PRESET set "PRESET=PRODUCT_DEMO"
+
+cmake --preset "%PRESET%" -DCMAKE_BUILD_TYPE=Release
 if errorlevel 1 goto :error
 
 cmake --build build_windows --config Release --parallel

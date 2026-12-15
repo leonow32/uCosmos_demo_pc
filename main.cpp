@@ -101,5 +101,6 @@ int main() {
 
     uCosmos_scheduler();
 
+	LOGW("End of main()");
     return 0;
 }

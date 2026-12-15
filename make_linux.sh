@@ -2,7 +2,9 @@
 set -e
 cd "$(dirname "$0")"
 
-cmake -S . -B build_linux -DCMAKE_BUILD_TYPE=Release -DSELECTED_PRODUCT=DEMO
+PRODUCT="${1:-PRODUCT_DEMO}"
+
+cmake -S . -B build_linux -DCMAKE_BUILD_TYPE=Release "-DSELECTED_PRODUCT=${PRODUCT}"
 cmake --build build_linux --parallel
 exec ./build_linux/uCosmos_demo
 
