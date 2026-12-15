@@ -10,3 +10,6 @@
 [submodule "crc"]
 	path = crc
 	url = https://github.com/leonow32/crc.git
+[submodule "tools_esp32"]
+	path = tools_esp32
+	url = https://github.com/leonow32/tools_esp32.git
