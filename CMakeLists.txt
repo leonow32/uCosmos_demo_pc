@@ -21,6 +21,21 @@ add_executable(uCosmos_demo
     "uCosmos/uCosmos.cpp"
 )
 
+if(SELECTED_PRODUCT STREQUAL "DEMO")
+    message("DEMO is enabled")
+    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO=1)
+endif()
+
+if(SELECTED_PRODUCT STREQUAL "DEMO_A")
+    message("DEMO_A is enabled")
+    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_A=1)
+endif()
+
+if(SELECTED_PRODUCT STREQUAL "DEMO_B")
+    message("DEMO_B is enabled")
+    target_compile_definitions(uCosmos_demo PRIVATE PRODUCT_DEMO_B=1)
+endif()
+
 target_include_directories(uCosmos_demo PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_definitions(uCosmos_demo PRIVATE _POSIX_C_SOURCE=200809L)
 set_property(TARGET uCosmos_demo PROPERTY CXX_STANDARD 17)

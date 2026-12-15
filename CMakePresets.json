@@ -2,17 +2,34 @@
     "version": 8,
     "configurePresets": [
         {
-            "name": "GCC 15.2.0 x86_64-w64-mingw32 (ucrt64)",
-            "displayName": "GCC 15.2.0 x86_64-w64-mingw32 (ucrt64)",
-            "description": "Using compilers: C = C:\\msys64\\ucrt64\\bin\\gcc.exe, CXX = C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "name": "uCosmosPreset_Demo",
             "generator": "MinGW Makefiles",
             "binaryDir": "${sourceDir}/build_windows",
             "cacheVariables": {
                 "CMAKE_INSTALL_PREFIX": "${sourceDir}/out/install/${presetName}",
                 "CMAKE_C_COMPILER": "C:/msys64/ucrt64/bin/gcc.exe",
                 "CMAKE_CXX_COMPILER": "C:/msys64/ucrt64/bin/g++.exe",
-                "CMAKE_BUILD_TYPE": "Debug"
+                "CMAKE_BUILD_TYPE": "Debug",
+                "SELECTED_PRODUCT": "DEMO"
             }
+        },
+        {
+            "name": "uCosmosPreset_DemoA",
+            "inherits": [
+                "uCosmosPreset_Demo"
+            ],
+            "cacheVariables": {
+                "SELECTED_PRODUCT": "DEMO_A"
+            }
+        },
+        {
+        "name": "uCosmosPreset_DemoB",
+        "inherits": [
+            "uCosmosPreset_Demo"
+        ],
+        "cacheVariables": {
+            "SELECTED_PRODUCT": "DEMO_B"
         }
+    }
     ]
 }
