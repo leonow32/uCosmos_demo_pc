@@ -2,6 +2,7 @@
 	path = uCosmos
 	url = https://github.com/leonow32/uCosmos.git
 	branch = 5.6.0
+	update = merge
 [submodule "cipher_aes128"]
 	path = cipher_aes128
 	url = https://github.com/leonow32/cipher_aes128.git
