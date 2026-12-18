@@ -28,3 +28,8 @@
 	url = https://github.com/leonow32/tools_rp.git
 	branch = main
 	update = merge
+[submodule "filter_iir"]
+	path = filter_iir
+	url = https://github.com/leonow32/filter_iir.git
+	branch = main
+	update = merge

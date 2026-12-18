@@ -14,6 +14,8 @@ add_executable(uCosmos_demo
     "crc/crc.cpp"
     "crc/crc_demo.cpp"
 
+    "filter_iir/iir_demo.cpp"
+
     "tools_esp32/tools_esp32.cpp"
 
     "tools_rp/tools_rp.cpp"
