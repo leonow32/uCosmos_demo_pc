@@ -14,6 +14,10 @@
 	#include "crc/crc.h"
 #endif
 
+#if COMPONENT_PLAYER
+	#include "player/player.h"
+#endif
+
 #if COMPONENT_TOOLS_ESP32
 	#include "tools_esp32/esp32.h"
 #endif
@@ -101,6 +105,10 @@ void sensor_task(run_mode_t run_mode) {
 
 int main() {
     uCosmos_init();
+
+	#if COMPONENT_PLAYER
+		player::init();
+	#endif
 
     // task_add(hello_task, 1000);
     task_add(clock_task, 10000);

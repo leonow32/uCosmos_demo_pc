@@ -33,8 +33,3 @@
 	url = https://github.com/leonow32/filter_iir.git
 	branch = main
 	update = merge
-[submodule "speaker"]
-	path = speaker
-	url = https://github.com/leonow32/speaker.git
-	branch = main
-	update = merge

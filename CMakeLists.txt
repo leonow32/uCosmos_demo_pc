@@ -16,7 +16,8 @@ add_executable(uCosmos_demo
 
     "filter_iir/iir_demo.cpp"
 
-    "speaker/speaker.cpp"
+    "player/player.cpp"
+    "player/player_demo.cpp"
 
     "tools_esp32/tools_esp32.cpp"
 
