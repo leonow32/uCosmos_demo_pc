@@ -18,6 +18,7 @@ add_executable(uCosmos_demo
 
     "player/player.cpp"
     "player/player_demo.cpp"
+    "_config/player_melodies.cpp"
 
     "tools_esp32/tools_esp32.cpp"
 
