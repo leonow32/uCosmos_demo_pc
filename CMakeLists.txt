@@ -36,3 +36,7 @@ target_compile_definitions(uCosmos_demo PRIVATE "${SELECTED_PRODUCT}=1")
 target_include_directories(uCosmos_demo PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
 target_compile_definitions(uCosmos_demo PRIVATE _POSIX_C_SOURCE=200809L)
 set_property(TARGET uCosmos_demo PROPERTY CXX_STANDARD 17)
+
+if(WIN32)
+    target_link_libraries(uCosmos_demo PRIVATE winmm)
+endif()
