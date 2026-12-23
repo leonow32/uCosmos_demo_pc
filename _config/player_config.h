@@ -3,7 +3,7 @@
 #include "_config/_config.h"
 #include <inttypes.h>
 
-#define PLAYER_CONFIG_VERSION				261219
+#define PLAYER_CONFIG_VERSION				261223
 
 #if PRODUCT_DEMO
 	#define PLAYER_GPIO						38
