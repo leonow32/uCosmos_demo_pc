@@ -6,7 +6,7 @@
 #define PLAYER_CONFIG_VERSION				261223
 
 #if PRODUCT_DEMO
-	#define PLAYER_GPIO						38
+	#define PLAYER_GPIO						15
 	#define	PLAYER_USE_DEMO_COMMANDS		1
 	#define PLAYER_DEFAULT_VOLUME			255					// Range 1..255
 

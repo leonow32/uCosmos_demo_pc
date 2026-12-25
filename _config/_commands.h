@@ -35,7 +35,7 @@
 
 const command_struct command_list[] = {
 	#include "uCosmos/commands.hxx"
-	
+
 	#if COMPONENT_CIPHER_AES128
 		#include "cipher_aes128/aes128_demo.hxx"
 	#endif
@@ -48,14 +48,12 @@ const command_struct command_list[] = {
 		#include "crc/crc_demo.hxx"
 	#endif
 
-	#if COMPONENT_PLAYER
-		{"note",			player::note_play_cmd},
-		{"melody",			player::melody_play_cmd},
-		{"volume",			player::volume_set_cmd},
-	#endif
-
 	#if COMPONENT_FILTER_IIR
 		#include "filter_iir/iir_demo.hxx"
+	#endif
+
+	#if COMPONENT_PLAYER
+		#include "player/player_demo.hxx"
 	#endif
 
 	#if COMPONENT_TOOLS_ESP32

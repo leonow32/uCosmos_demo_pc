@@ -1,8 +1,8 @@
 #ifndef GENERAL_CONFIG_H_
 #define GENERAL_CONFIG_H_
 
-// Product selection is make by CMakePresets.json file, not here
-// #define PRODUCT_DEMO						1
+// Product selection
+#define PRODUCT_DEMO						1
 // #define PRODUCT_DEMO_A					0
 // #define PRODUCT_DEMO_B					0
 
@@ -13,7 +13,7 @@
 	#define COMPONENT_CIPHER_SBOX			1
 	#define COMPONENT_FILTER_IIR			1
 	#define COMPONENT_PLAYER				1
-
+	
 	#if ESP_PLATFORM
 		#define COMPONENT_TOOLS_ESP32		1
 	#endif
