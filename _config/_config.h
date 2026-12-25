@@ -13,8 +13,14 @@
 	#define COMPONENT_CIPHER_SBOX			1
 	#define COMPONENT_FILTER_IIR			1
 	#define COMPONENT_PLAYER				1
-	#define COMPONENT_TOOLS_ESP32			0
-	#define COMPONENT_TOOLS_RP				0
+
+	#if ESP_PLATFORM
+		#define COMPONENT_TOOLS_ESP32		1
+	#endif
+
+	#if PICO_RP2040 || PICO_RP2350
+		#define COMPONENT_TOOLS_RP			1
+	#endif
 #endif
 
 #if PRODUCT_DEMO_A
