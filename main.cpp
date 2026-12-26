@@ -18,6 +18,10 @@
 	#include "player/player.h"
 #endif
 
+#if COMPONENT_STORAGE
+	#include "storage/storage.h"
+#endif
+
 #if COMPONENT_TOOLS_ESP32
 	#include "tools_esp32/esp32.h"
 #endif
@@ -108,6 +112,10 @@ int main() {
 
 	#if COMPONENT_PLAYER
 		player::init();
+	#endif
+
+	#if COMPONENT_STORAGE
+		storage::init();
 	#endif
 
     // task_add(hello_task, 1000);
