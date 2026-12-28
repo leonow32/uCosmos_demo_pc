@@ -7,6 +7,7 @@
 
 #if PRODUCT_DEMO
 	#define STORAGE_FILE					"storage.txt"
+	#define STORAGE_FOLDER					"var"
 	#define STORAGE_VAR_NAME_BUF_SIZE		32					// Including NUL
 	#define STORAGE_PATH_SIZE				40
 	#define	STORAGE_USE_DEMO_COMMANDS		1
