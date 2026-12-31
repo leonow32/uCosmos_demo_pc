@@ -23,11 +23,11 @@
 #endif
 
 #if COMPONENT_TOOLS_ESP32
-	#include "tools_esp32/esp32.h"
+	#include "tools_esp32/tools_esp32.h"
 #endif
 
 #if COMPONENT_TOOLS_RP
-	#include "tools_rp/rp.h"
+	#include "tools_rp/tools_rp.h"
 #endif
 
 #define GENERATE_SLEEP_TASK(name)    \
