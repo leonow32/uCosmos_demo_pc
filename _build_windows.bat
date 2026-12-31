@@ -10,7 +10,8 @@ if errorlevel 1 goto :error
 cmake --build build_windows --config Release --parallel
 if errorlevel 1 goto :error
 
-call build_windows\uCosmos_demo.exe
+cd build_windows
+call uCosmos_demo.exe
 exit /b 0
 
 :error
