@@ -16,6 +16,8 @@ add_executable(uCosmos_demo
 
     "filter_iir/iir_demo.cpp"
 
+    "morse/morse.cpp"
+
     "player/player.cpp"
     "player/player_demo.cpp"
     "_config/player_melodies.cpp"

@@ -21,6 +21,10 @@
 	#include "filter_iir/iir_demo.h"
 #endif
 
+#if COMPONENT_MORSE
+	#include "morse/morse.h"
+#endif
+
 #if COMPONENT_PLAYER
 	#include "player/player_demo.h"
 #endif
@@ -54,6 +58,10 @@ const command_struct command_list[] = {
 
 	#if COMPONENT_FILTER_IIR
 		#include "filter_iir/iir_demo.hxx"
+	#endif
+
+	#if COMPONENT_MORSE
+		#include "morse/morse.hxx"
 	#endif
 
 	#if COMPONENT_PLAYER

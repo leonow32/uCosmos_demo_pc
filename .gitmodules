@@ -35,3 +35,6 @@
 	path = storage
 	url = https://github.com/leonow32/storage.git
 	branch = main
+[submodule "morse"]
+	path = morse
+	url = https://github.com/leonow32/morse.git
